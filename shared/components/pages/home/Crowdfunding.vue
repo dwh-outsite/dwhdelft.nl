@@ -24,6 +24,10 @@ nl:
 <script setup>
 import crowdfundingImage from '#shared/assets/images/crowdfunding.jpg'
 
+defineProps({
+  compact: { type: Boolean, default: false },
+})
+
 const { t, locale } = useT()
 const progress = ref(null)
 const progressError = ref(false)
@@ -58,9 +62,10 @@ const formattedPercentage = computed(() =>
 
 <template>
   <section class="bg-white">
-    <ElementsContainer class="py-12 md:py-16">
+    <ElementsContainer :class="compact ? '!px-0 pt-8 lg:pt-0' : 'py-12 md:py-16'">
       <div
         class="mx-auto grid max-w-5xl items-center gap-8 overflow-hidden rounded-xl bg-cover bg-center px-6 py-10 text-center text-white shadow-lg md:grid-cols-2 md:px-10"
+        :class="compact && 'lg:grid-cols-1'"
         :style="{
           backgroundImage: `linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url(${crowdfundingImage})`,
         }"

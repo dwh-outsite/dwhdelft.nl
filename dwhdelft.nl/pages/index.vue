@@ -62,14 +62,12 @@ const instagramChannels = [
   </LayoutHeader>
 
   <section class="overflow-x-hidden">
-    <div class="container mx-auto pb-28 pt-12 md:flex">
-      <div class="flex-1 px-4 lg:pr-32">
+    <div class="container mx-auto px-4 pb-64 pt-12 lg:flex lg:gap-12">
+      <div class="lg:w-1/2">
         <PagesHomeIntro />
       </div>
-      <div class="hidden lg:block">
-        <div class="relative z-50 -mt-7 mr-8 rotate-[5deg] border bg-white p-4 shadow-lg">
-          <img src="~/assets/images/photos/building.jpg" class="w-96" />
-        </div>
+      <div class="lg:w-1/2">
+        <PagesHomeCrowdfunding compact />
       </div>
     </div>
   </section>
@@ -83,8 +81,6 @@ const instagramChannels = [
       <PagesHomeBulletPoints />
     </LayoutEmulatedSkewedSection>
   </div>
-
-  <PagesHomeCrowdfunding />
 
   <section id="join-dwh" class="bg-brand-500">
     <PagesHomeJoinOptions />

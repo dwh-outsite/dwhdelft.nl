@@ -84,6 +84,8 @@ const instagramChannels = [
     </LayoutEmulatedSkewedSection>
   </div>
 
+  <PagesHomeCrowdfunding />
+
   <section id="join-dwh" class="bg-brand-500">
     <PagesHomeJoinOptions />
   </section>

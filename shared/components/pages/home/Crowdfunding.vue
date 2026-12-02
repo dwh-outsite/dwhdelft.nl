@@ -22,7 +22,7 @@ nl:
 </i18n>
 
 <script setup>
-import crowdfundingImage from '~/assets/images/photos/crowdfunding.jpg'
+import crowdfundingImage from '#shared/assets/images/crowdfunding.jpg'
 
 const { t, locale } = useT()
 const progress = ref(null)

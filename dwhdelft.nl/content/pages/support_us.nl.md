@@ -31,13 +31,14 @@ IBAN: NL75 INGB 0003 2492 37 t.n.v. DWH ledenadministratie.
 Wilt u jaarlijks een gift doen en dit vastleggen dan kunt u het
 onderstaande formulier invullen en mailen naar
 [penningmeester@dwhdelft.nl](mailto:penningmeester@dwhdelft.nl).
-Door ook een incassomachtiging hierbij af te geven kunt u uw gift elk jaar
-automatisch laten regelen.
 
 <FilesList folder-id="17w67mVzuluZCErwxEFnZTdR1MCYrIy0i"></FilesList>
 
+Leden kunnen een automatische jaarlijkse donatie instellen via
+[My DWH[(https://my.dwhdelft.nl/payments).
+
 ### Fiscaal voordelig schenken
-De Delftse Werkgroep Homoseksualiteit heeft een [ANBI-status](/anbi) hierdoor kunt
+DWH heeft een [ANBI-status](/anbi) hierdoor kunt
 u onder bepaalde voorwaarden fiscaal voordelig schenken aan onze vereniging. Voor
 de exacte huidige voorwaarden verwijzen wij u door naar de
 [website van de belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/gift-aftrekken).

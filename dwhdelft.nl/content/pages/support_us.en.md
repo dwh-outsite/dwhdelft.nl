@@ -29,13 +29,14 @@ You can donate by transferring money to IBAN: NL75 INGB 0003 2492 37 t.n.v.
 DWH ledenadministratie. If you want to gift yearly and put it on paper you can
 fill in the form below and send it to
 [penningmeester@dwhdelft.nl](mailto:penningmeester@dwhdelft.nl).
-By also filling out the direct debit (incasso) form the donation can be done
-automatically every year.
 
 <FilesList folder-id="17w67mVzuluZCErwxEFnZTdR1MCYrIy0i"></FilesList>
 
+Members can set up an automatic yearly donation through
+[My DWH[(https://my.dwhdelft.nl/payments).
+
 ### Tax deduction
-The Delftse Werkgroep Homoseksualiteit (DWH) has an
+DWH has an
 [ANBI (public benefit institution) status](/en/anbi). Under certain conditions your
 donation might be tax deductible. For the exact conditions for which this tax
 deduction applies we refer to the

@@ -33,7 +33,7 @@ fill in the form below and send it to
 <FilesList folder-id="17w67mVzuluZCErwxEFnZTdR1MCYrIy0i"></FilesList>
 
 Members can set up an automatic yearly donation through
-[My DWH[(https://my.dwhdelft.nl/payments).
+[My DWH](https://my.dwhdelft.nl/payments).
 
 ### Tax deduction
 DWH has an

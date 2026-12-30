@@ -35,7 +35,7 @@ onderstaande formulier invullen en mailen naar
 <FilesList folder-id="17w67mVzuluZCErwxEFnZTdR1MCYrIy0i"></FilesList>
 
 Leden kunnen een automatische jaarlijkse donatie instellen via
-[My DWH[(https://my.dwhdelft.nl/payments).
+[My DWH](https://my.dwhdelft.nl/payments).
 
 ### Fiscaal voordelig schenken
 DWH heeft een [ANBI-status](/anbi) hierdoor kunt
